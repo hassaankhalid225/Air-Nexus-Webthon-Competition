@@ -73,7 +73,7 @@ What went wrong last time and how we avoid it: `docs/playbook/lessons-learned.md
 | `.claude/rules/` | Always-on standards (competition compliance, code, security, design, deploy, honesty) |
 | `.claude/skills/` | Playbooks loaded by description or `/name` |
 | `.claude/agents/` | Specialised subagents for parallel work |
-| `docs/playbook/` | Day-of runbook, 3-hour time plan, lessons learned, toolkit guide, team roles |
+| `docs/playbook/` | Day-of runbook, 3-hour plan, lessons learned, MASTER-PROMPT (paste into a new session), team roles |
 | `docs/templates/` | Short planning templates copied into `app/docs/` on the day |
 | `brief/` | Rule book + the theme when it arrives |
 | `scripts/verify-toolkit.mjs` | Validates skills/agents/rules/links |
